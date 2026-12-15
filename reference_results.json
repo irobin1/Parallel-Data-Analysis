@@ -1,0 +1,101 @@
+{
+  "reference_method": "Independent csv streaming and exact Python integer accumulation over the original full train.csv; no Pandas functions used.",
+  "results": {
+    "10000": {
+      "row_count": 10000,
+      "trip_duration_average": 920.2059,
+      "trip_duration_min": 2,
+      "trip_duration_max": 86357,
+      "vendor_counts": {
+        "2": 5303,
+        "1": 4697
+      },
+      "passenger_counts": {
+        "1": 7065,
+        "6": 327,
+        "4": 211,
+        "2": 1467,
+        "3": 379,
+        "5": 551
+      },
+      "vendor_mean_duration": {
+        "2": 999.6064491797096,
+        "1": 830.5612092825207
+      }
+    },
+    "100000": {
+      "row_count": 100000,
+      "trip_duration_average": 939.86426,
+      "trip_duration_min": 1,
+      "trip_duration_max": 86390,
+      "vendor_counts": {
+        "2": 53349,
+        "1": 46651
+      },
+      "passenger_counts": {
+        "1": 70776,
+        "6": 3295,
+        "4": 1956,
+        "2": 14455,
+        "3": 4042,
+        "5": 5475,
+        "0": 1
+      },
+      "vendor_mean_duration": {
+        "2": 1031.8468574856136,
+        "1": 834.6750980686373
+      }
+    },
+    "500000": {
+      "row_count": 500000,
+      "trip_duration_average": 955.217806,
+      "trip_duration_min": 1,
+      "trip_duration_max": 1939736,
+      "vendor_counts": {
+        "2": 267227,
+        "1": 232773
+      },
+      "passenger_counts": {
+        "1": 354529,
+        "6": 16356,
+        "4": 9575,
+        "2": 72206,
+        "3": 20536,
+        "5": 26780,
+        "0": 15,
+        "7": 2,
+        "9": 1
+      },
+      "vendor_mean_duration": {
+        "2": 1054.9489273164763,
+        "1": 840.7249380297543
+      }
+    },
+    "1000000": {
+      "row_count": 1000000,
+      "trip_duration_average": 962.941554,
+      "trip_duration_min": 1,
+      "trip_duration_max": 3526282,
+      "vendor_counts": {
+        "2": 534456,
+        "1": 465544
+      },
+      "passenger_counts": {
+        "1": 708694,
+        "6": 33076,
+        "4": 19412,
+        "2": 144029,
+        "3": 41046,
+        "5": 53701,
+        "0": 37,
+        "7": 3,
+        "9": 1,
+        "8": 1
+      },
+      "vendor_mean_duration": {
+        "2": 1059.5709038723487,
+        "1": 852.0086758716684
+      }
+    }
+  }
+}
